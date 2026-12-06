@@ -5,7 +5,8 @@
 The content is general education, not medical advice or a field identification key.
 
 ## Guides
-- [Snake anatomy](https://snakewise.org/anatomy.html): skeleton, scales and shedding, senses, jaws and organs
+- [Snake anatomy](https://snakewise.org/anatomy.html): spine and ribs, hind limb remnants, scales and eyes, tongue and vomeronasal organ, infrared pits, hearing, jaws, heart and lungs (sources checked 6 December 2026)
+- [No shop](https://snakewise.org/shop/): SnakeWise does not sell snakes, gear or gifts. The page says that plainly.
 - [How snakes move](https://snakewise.org/movement.html): lateral undulation, concertina, rectilinear, sidewinding and gliding; section anchors (#lateral-undulation, #concertina, #rectilinear, #sidewinding, #specialists) and a 6-question FAQ (#faq)
 - [Venom vs constriction](https://snakewise.org/venom-constriction.html): how snakes subdue prey, fang types, venomous vs poisonous
 - [Snake species facts](https://snakewise.org/species.html): longest, heaviest, smallest and most venomous snakes; comparison table, 12 species profiles with anchors (#king-cobra, #reticulated-python, #inland-taipan, #barbados-threadsnake...) and a 7-question FAQ

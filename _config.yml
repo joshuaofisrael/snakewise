@@ -7,3 +7,4 @@ exclude:
   - outreach-*.md
   - screens
   - edu
+  - archive
