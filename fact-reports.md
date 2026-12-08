@@ -35,3 +35,14 @@ Ideas not yet covered: Indian egg-eater (Elachistodon), green anaconda (deeper: 
 | 2026-11-18 | /blog/are-snakes-cold-blooded.html | Snakes are ectotherms: body temperature follows the surroundings; basking and warm surfaces to heat up; shade and cover to cool down; cold-weather brumation or hibernation where winters are cold; brooding pythons twitch muscles to warm eggs; bite response is emergency services or poison control first | Smithsonian National Zoo serpent Q&A; San Diego Zoo Wildlife Alliance reptiles; Australian Museum reptiles; Montana FWP living with snakes; Washington DFW living with snakes |
 | 2026-11-20 | /blog/paradise-flying-snake.html (refresh, not a new article) | Mean horizontal glide 10.14 m (SD 2.69) from 9.62 m; airspeed 10.0 m/s (SD 0.9); minimum glide angle mean 28° (SD 10), shallowest recorded 13°; 14 of 21 snakes; mass 3.0–82.7 g; SVL 31.0–86.5 cm; J-loop is the only true jump in snakes; flattened width about twice resting width; undulation is horizontal and vertical waves 90° apart, frequencies differ by 2; three subspecies; oviparous; name means park; removed unsourced "harmless" claim | Socha, O'Dempsey & LaBarbera 2005 JEB doi:10.1242/jeb.01579 (full text); Socha 2006 JEB doi:10.1242/jeb.02381 (full text); Yeaton, Ross, Baumgardner & Socha 2020 Nat Phys doi:10.1038/s41567-020-0935-4 (abstract); Socha 2002 Nature doi:10.1038/418603a (Europe PMC abstract); Reptile Database species account, all checked 20 Nov 2026 |
 | 2026-11-20 | /venom-constriction.html (quality pass) | Boa constriction of anesthetized rats: femoral pressure halved within 6 s, venous pressure up 6x, 10 of 11 rats with cardiac electrical dysfunction by a mean 6.5 min; conclusion circulatory arrest; not generalised beyond that study. Rhabdophis tigrinus nuchal bufadienolides are sequestered from toads | Boback et al. 2015 JEB doi:10.1242/jeb.121384 (Crossref/publisher abstract); Hutchinson et al. 2007 PNAS doi:10.1073/pnas.0610785104 (Crossref/publisher abstract); both checked 20 Nov 2026 |
+
+
+## 2026-12-08 AdSense content pass
+Guides published (facts limited to pages and sources already on SnakeWise, plus the Reptile Database home page opened 8 December 2026 and the Scientific Reports krait paper opened the same day):
+- /guides/snake-families.html
+- /guides/a-year-with-a-snake.html
+- /guides/how-to-watch-a-snake.html
+- /guides/from-egg-to-adult.html
+Thin posts expanded: how-many-species (Reptile Database release notes, Dec 2022 / July 2022 / March 2022), krait strip test (Thumtecho et al. 2026 full record: affiliations, spiked commercial matrices, patent EP23202838.1, funding), necks (Head and Polly 2015 and Gomez et al. 2008, already cited), global burden (Ediriweera et al. 2026 and WHO fact sheet, already cited).
+Vocabulary colubrid line aligned with the glossary: family membership is not proof a snake is harmless.
+No AdSense tag, no ads.txt line, analytics snippets unchanged.
