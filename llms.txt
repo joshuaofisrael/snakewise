@@ -15,6 +15,14 @@ The content is general education, not medical advice or a field identification k
 - [Pet snakes for beginners](https://snakewise.org/pets.html): is a snake right for you, best beginner species, enclosure, heat and humidity, what pet snakes eat, and signs of illness (FAQ)
 - [Snake glossary](https://snakewise.org/glossary.html): plain-English definitions of 18 snake and herpetology terms (brumation, colubrid, constriction, ecdysis, ectotherm, elapid, fang, heat pit, Jacobson's organ, neurotoxin, oviparous, viviparous, ophiophagous, scute, spectacle/brille, venom, viper and more), each with a linkable anchor such as #ecdysis or #jacobsons-organ; DefinedTermSet JSON-LD
 
+
+## Longer guides
+- [Snake guides](https://snakewise.org/guides/): four long reads that gather sourced SnakeWise articles (2026-12-08)
+- [What the main snake families mean](https://snakewise.org/guides/snake-families.html): colubrids, elapids, vipers, boas and pythons, and why a family name is not a safety rating
+- [A year with a snake](https://snakewise.org/guides/a-year-with-a-snake.html): ectothermy, basking, brumation, fasting, shedding, garter dens and king cobra nests
+- [How to watch a snake without getting closer](https://snakewise.org/guides/how-to-watch-a-snake.html): what to write down from a distance, and what not to trust as identification
+- [From egg to adult](https://snakewise.org/guides/from-egg-to-adult.html): eggs, live birth, parthenogenesis, king cobra care, and shedding as growth
+
 ## Blog
 - [Are Snakes Cold-Blooded? How They Warm Up and Cool Down](https://snakewise.org/blog/are-snakes-cold-blooded.html): snakes are ectotherms (cold-blooded in the everyday sense); they bask or use warm surfaces to heat up and shade or cover to cool down; brooding pythons can twitch muscles to warm eggs (Smithsonian National Zoo, San Diego Zoo, Australian Museum, Montana FWP, Washington DFW, checked 18 Nov 2026)
 - [What Should You Do If You Find a Snake in Your Yard?](https://snakewise.org/blog/what-to-do-if-you-find-a-snake-in-your-yard.html): stay calm and keep distance, protect pets and children, do not rely on head-shape ID, reduce rodent attractants, call a professional or emergency services (Florida FWC, checked 16 Nov 2026)
