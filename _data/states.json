@@ -1,0 +1,1077 @@
+[
+  {
+    "slug": "alabama",
+    "name": "Alabama",
+    "agency": "Alabama Department of Conservation and Natural Resources (Outdoor Alabama)",
+    "agency_url": "https://www.outdooralabama.com/",
+    "venomous": [
+      "Copperhead",
+      "Cottonmouth",
+      "Eastern coral snake",
+      "Eastern diamondback rattlesnake",
+      "Pigmy rattlesnake",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Black racer",
+      "Rat snakes",
+      "Garter snakes",
+      "Watersnakes"
+    ],
+    "notes": "Outdoor Alabama lists six venomous snake species among the state's snakes.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "eastern-coral-snake",
+      "eastern-diamondback-rattlesnake",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "alaska",
+    "name": "Alaska",
+    "agency": "Alaska Department of Fish and Game",
+    "agency_url": "https://www.adfg.alaska.gov/",
+    "venomous": [],
+    "common": [],
+    "notes": "ADF&G states Alaska has a complete absence of snakes (no lizards, freshwater turtles, or snakes).",
+    "species_links": []
+  },
+  {
+    "slug": "arizona",
+    "name": "Arizona",
+    "agency": "Arizona Game and Fish Department",
+    "agency_url": "https://www.azgfd.com/",
+    "venomous": [
+      "Western diamond-backed rattlesnake",
+      "Sidewinder",
+      "Arizona black rattlesnake",
+      "Rock rattlesnake",
+      "Speckled rattlesnake",
+      "Black-tailed rattlesnake",
+      "Mohave rattlesnake",
+      "and other rattlesnakes listed by AZGFD"
+    ],
+    "common": [
+      "Gopher snakes",
+      "Kingsnakes",
+      "Whipsnakes"
+    ],
+    "notes": "Arizona has many rattlesnake species; AZGFD field accounts cover identification.",
+    "species_links": [
+      "sidewinder",
+      "california-kingsnake"
+    ]
+  },
+  {
+    "slug": "arkansas",
+    "name": "Arkansas",
+    "agency": "Arkansas Game and Fish Commission",
+    "agency_url": "https://www.agfc.com/",
+    "venomous": [
+      "Copperhead",
+      "Cottonmouth",
+      "Western diamondback rattlesnake",
+      "Timber rattlesnake",
+      "Western pigmy rattlesnake",
+      "Texas coral snake"
+    ],
+    "common": [
+      "Rat snakes",
+      "Kingsnakes",
+      "Garter snakes"
+    ],
+    "notes": "AGFC states Arkansas has 36 snake species, six of which are venomous.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "california",
+    "name": "California",
+    "agency": "University of California Statewide IPM Program (UC ANR)",
+    "agency_url": "https://ipm.ucanr.edu/",
+    "venomous": [
+      "Western rattlesnake",
+      "Sidewinder",
+      "Mohave rattlesnake",
+      "Speckled rattlesnake",
+      "Western diamond-backed rattlesnake",
+      "Red diamond rattlesnake",
+      "Panamint rattlesnake"
+    ],
+    "common": [
+      "California kingsnake",
+      "Gopher snake",
+      "Garter snakes"
+    ],
+    "notes": "UC IPM Pest Notes on rattlesnakes summarise California's venomous rattlesnakes. Yellow-bellied sea snakes are oceanic, not land snakes.",
+    "species_links": [
+      "sidewinder",
+      "california-kingsnake",
+      "yellow-bellied-sea-snake"
+    ]
+  },
+  {
+    "slug": "colorado",
+    "name": "Colorado",
+    "agency": "Colorado Parks and Wildlife",
+    "agency_url": "https://cpw.state.co.us/",
+    "venomous": [
+      "Prairie rattlesnake",
+      "Midget faded / western rattlesnake",
+      "Massasauga"
+    ],
+    "common": [
+      "Bullsnake",
+      "Garter snakes",
+      "Racers"
+    ],
+    "notes": "CPW says there are three kinds of rattlesnakes in Colorado.",
+    "species_links": []
+  },
+  {
+    "slug": "connecticut",
+    "name": "Connecticut",
+    "agency": "Connecticut DEEP Wildlife Division",
+    "agency_url": "https://portal.ct.gov/deep/wildlife",
+    "venomous": [
+      "Northern copperhead",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Milk snake",
+      "Black rat snake"
+    ],
+    "notes": "DEEP: 14 native snake species; only 2 are venomous.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake",
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "delaware",
+    "name": "Delaware",
+    "agency": "Delaware DNREC",
+    "agency_url": "https://dnrec.delaware.gov/",
+    "venomous": [
+      "Eastern copperhead"
+    ],
+    "common": [
+      "Rat snakes",
+      "Watersnakes",
+      "Hognose snakes"
+    ],
+    "notes": "DNREC: Delaware has only one venomous snake species, the eastern copperhead (limited localities).",
+    "species_links": [
+      "copperhead",
+      "eastern-hognose-snake"
+    ]
+  },
+  {
+    "slug": "florida",
+    "name": "Florida",
+    "agency": "Florida Fish and Wildlife Conservation Commission",
+    "agency_url": "https://myfwc.com/wildlifehabitats/wildlife/snake/",
+    "venomous": [
+      "Eastern coral snake",
+      "Southern copperhead",
+      "Cottonmouth",
+      "Eastern diamondback rattlesnake",
+      "Timber rattlesnake",
+      "Dusky pygmy rattlesnake"
+    ],
+    "common": [
+      "Corn snake",
+      "Black racer",
+      "Rat snakes",
+      "Watersnakes"
+    ],
+    "notes": "FWC: only six of Florida's 44 snake species are venomous. Burmese pythons are invasive in South Florida.",
+    "species_links": [
+      "eastern-coral-snake",
+      "copperhead",
+      "cottonmouth",
+      "eastern-diamondback-rattlesnake",
+      "timber-rattlesnake",
+      "corn-snake",
+      "burmese-python"
+    ]
+  },
+  {
+    "slug": "georgia",
+    "name": "Georgia",
+    "agency": "Georgia DNR Wildlife Resources Division",
+    "agency_url": "https://georgiawildlife.com/",
+    "venomous": [
+      "Copperhead",
+      "Northern cottonmouth",
+      "Florida cottonmouth",
+      "Eastern diamond-backed rattlesnake",
+      "Timber rattlesnake",
+      "Pigmy rattlesnake",
+      "Eastern coral snake"
+    ],
+    "common": [
+      "Corn snake",
+      "Rat snakes",
+      "Black racer"
+    ],
+    "notes": "Georgia DNR venomous-snake materials list the pit vipers and coral snake above.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "eastern-diamondback-rattlesnake",
+      "timber-rattlesnake",
+      "eastern-coral-snake",
+      "corn-snake"
+    ]
+  },
+  {
+    "slug": "hawaii",
+    "name": "Hawaii",
+    "agency": "Hawaii DLNR / Hawaii Department of Agriculture and Biosecurity",
+    "agency_url": "https://dlnr.hawaii.gov/",
+    "venomous": [
+      "Yellow-bellied sea snake (ocean only; rarely ashore)"
+    ],
+    "common": [
+      "Brahminy blind snake (introduced)"
+    ],
+    "notes": "Hawaii has no native land snakes. DLNR/HDOA warn that yellow-bellied sea snakes are venomous if they wash ashore. An introduced blind snake occurs on land.",
+    "species_links": [
+      "yellow-bellied-sea-snake",
+      "brahminy-blind-snake"
+    ]
+  },
+  {
+    "slug": "idaho",
+    "name": "Idaho",
+    "agency": "Idaho Department of Fish and Game",
+    "agency_url": "https://idfg.idaho.gov/",
+    "venomous": [
+      "Western rattlesnake",
+      "Prairie rattlesnake"
+    ],
+    "common": [
+      "Gopher snakes",
+      "Garter snakes"
+    ],
+    "notes": "IDFG materials discuss rattlesnakes as Idaho's venomous snakes.",
+    "species_links": []
+  },
+  {
+    "slug": "illinois",
+    "name": "Illinois",
+    "agency": "Illinois Department of Natural Resources",
+    "agency_url": "https://dnr.illinois.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Northern cottonmouth",
+      "Timber rattlesnake",
+      "Eastern massasauga"
+    ],
+    "common": [
+      "Garter snakes",
+      "Racers",
+      "Watersnakes"
+    ],
+    "notes": "IDNR Wild About Illinois Snakes gallery lists the venomous species above.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "indiana",
+    "name": "Indiana",
+    "agency": "Indiana Department of Natural Resources",
+    "agency_url": "https://www.in.gov/dnr/",
+    "venomous": [
+      "Timber rattlesnake",
+      "Eastern massasauga",
+      "Copperhead",
+      "Cottonmouth"
+    ],
+    "common": [
+      "Garter snakes",
+      "Racers",
+      "Rat snakes"
+    ],
+    "notes": "Indiana DNR: 4 of 32 snake species are venomous; only copperheads are somewhat common.",
+    "species_links": [
+      "timber-rattlesnake",
+      "copperhead",
+      "cottonmouth"
+    ]
+  },
+  {
+    "slug": "iowa",
+    "name": "Iowa",
+    "agency": "Iowa Department of Natural Resources",
+    "agency_url": "https://www.iowadnr.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Timber rattlesnake",
+      "Prairie rattlesnake",
+      "Eastern massasauga",
+      "Western massasauga"
+    ],
+    "common": [
+      "Garter snakes",
+      "Bullsnakes",
+      "Fox snakes"
+    ],
+    "notes": "Iowa DNR materials include these rattlesnakes and copperhead among venomous species.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "kansas",
+    "name": "Kansas",
+    "agency": "Kansas Herpetofaunal Atlas (Sternberg Museum / FHSU)",
+    "agency_url": "https://webapps.fhsu.edu/ksherp/",
+    "venomous": [
+      "Eastern copperhead",
+      "Broad-banded copperhead",
+      "Northern cottonmouth",
+      "Western diamond-backed rattlesnake",
+      "Timber rattlesnake",
+      "Prairie rattlesnake",
+      "Western massasauga"
+    ],
+    "common": [
+      "Bullsnake",
+      "Racers",
+      "Garter snakes"
+    ],
+    "notes": "Kansas Herpetofaunal Atlas (museum atlas) documents venomous species accounts for the state.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "kentucky",
+    "name": "Kentucky",
+    "agency": "Kentucky Department of Fish and Wildlife Resources",
+    "agency_url": "https://fw.ky.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Timber rattlesnake",
+      "Northern cottonmouth",
+      "Western pigmy rattlesnake"
+    ],
+    "common": [
+      "Rat snakes",
+      "Garter snakes",
+      "Racers"
+    ],
+    "notes": "KDFWR snakes pages list these four venomous species.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake",
+      "cottonmouth"
+    ]
+  },
+  {
+    "slug": "louisiana",
+    "name": "Louisiana",
+    "agency": "Louisiana Department of Wildlife and Fisheries",
+    "agency_url": "https://www.wlf.louisiana.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Harlequin coral snake",
+      "Eastern diamond-backed rattlesnake",
+      "Northern cottonmouth",
+      "Pygmy rattlesnake",
+      "Timber rattlesnake",
+      "Texas coral snake"
+    ],
+    "common": [
+      "Rat snakes",
+      "Watersnakes",
+      "Garter snakes"
+    ],
+    "notes": "LDWF field guide / poster materials list these venomous snakes.",
+    "species_links": [
+      "copperhead",
+      "eastern-coral-snake",
+      "eastern-diamondback-rattlesnake",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "maine",
+    "name": "Maine",
+    "agency": "Maine Department of Inland Fisheries and Wildlife",
+    "agency_url": "https://www.maine.gov/ifw/",
+    "venomous": [],
+    "common": [
+      "Common garter snake",
+      "Milk snake",
+      "Northern watersnake"
+    ],
+    "notes": "Maine IFW: all Maine snakes are non-venomous. Timber rattlesnake is extirpated (no credible evidence since the mid-1800s).",
+    "species_links": [
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "maryland",
+    "name": "Maryland",
+    "agency": "Maryland Department of Natural Resources",
+    "agency_url": "https://dnr.maryland.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Rat snakes",
+      "Watersnakes"
+    ],
+    "notes": "Maryland DNR: copperhead and timber rattlesnake are the medically significant venomous snakes.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "massachusetts",
+    "name": "Massachusetts",
+    "agency": "MassWildlife",
+    "agency_url": "https://www.mass.gov/orgs/division-of-fisheries-and-wildlife",
+    "venomous": [
+      "Timber rattlesnake",
+      "Copperhead"
+    ],
+    "common": [
+      "Garter snakes",
+      "Milk snake",
+      "Black racer"
+    ],
+    "notes": "MassWildlife: only 2 of 14 snake types are venomous; both are state endangered and local.",
+    "species_links": [
+      "timber-rattlesnake",
+      "copperhead",
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "michigan",
+    "name": "Michigan",
+    "agency": "Michigan Department of Natural Resources",
+    "agency_url": "https://www.michigan.gov/dnr",
+    "venomous": [
+      "Eastern massasauga rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Racers",
+      "Watersnakes"
+    ],
+    "notes": "Michigan DNR: the eastern massasauga is the only venomous snake; the other species are nonvenomous.",
+    "species_links": [
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "minnesota",
+    "name": "Minnesota",
+    "agency": "Minnesota Department of Natural Resources",
+    "agency_url": "https://www.dnr.state.mn.us/",
+    "venomous": [
+      "Timber rattlesnake",
+      "Eastern massasauga"
+    ],
+    "common": [
+      "Garter snakes",
+      "Bullsnake",
+      "Fox snake"
+    ],
+    "notes": "Minnesota DNR: 2 of 17 snake species are venomous, both only in southeastern counties and rarely encountered.",
+    "species_links": [
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "mississippi",
+    "name": "Mississippi",
+    "agency": "Mississippi State University Extension",
+    "agency_url": "http://extension.msstate.edu/",
+    "venomous": [
+      "Southern copperhead",
+      "Cottonmouth",
+      "Eastern diamond-backed rattlesnake",
+      "Canebrake / timber rattlesnake",
+      "Pygmy rattlesnakes",
+      "Harlequin coral snake"
+    ],
+    "common": [
+      "Rat snakes",
+      "Racers",
+      "Watersnakes"
+    ],
+    "notes": "MSU Extension Publication 2277 summarises venomous snakes of Mississippi.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "eastern-diamondback-rattlesnake",
+      "timber-rattlesnake",
+      "eastern-coral-snake"
+    ]
+  },
+  {
+    "slug": "missouri",
+    "name": "Missouri",
+    "agency": "Missouri Department of Conservation",
+    "agency_url": "https://mdc.mo.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Northern cottonmouth",
+      "Timber rattlesnake",
+      "Eastern massasauga",
+      "Prairie massasauga",
+      "Western pygmy rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Racers",
+      "Rat snakes"
+    ],
+    "notes": "MDC Guide to Missouri's Snakes lists these venomous species.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "montana",
+    "name": "Montana",
+    "agency": "Montana State University Extension",
+    "agency_url": "https://www.montana.edu/extension/",
+    "venomous": [
+      "Prairie rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Bullsnake",
+      "Racers"
+    ],
+    "notes": "MSU Extension MontGuide on rattlesnake safety treats prairie rattlesnake as Montana's venomous snake.",
+    "species_links": []
+  },
+  {
+    "slug": "nebraska",
+    "name": "Nebraska",
+    "agency": "Nebraska Game and Parks Commission",
+    "agency_url": "http://outdoornebraska.gov/",
+    "venomous": [
+      "Copperhead",
+      "Timber rattlesnake",
+      "Prairie rattlesnake",
+      "Western massasauga"
+    ],
+    "common": [
+      "Bullsnake",
+      "Garter snakes",
+      "Racers"
+    ],
+    "notes": "Nebraska Game and Parks snakes materials list these venomous species.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "nevada",
+    "name": "Nevada",
+    "agency": "Nevada Department of Wildlife",
+    "agency_url": "https://www.ndow.org/",
+    "venomous": [
+      "Great Basin rattlesnake",
+      "Mojave green rattlesnake",
+      "Sidewinder",
+      "Southwestern speckled rattlesnake",
+      "Western diamondback rattlesnake",
+      "Panamint rattlesnake"
+    ],
+    "common": [
+      "Gopher snakes",
+      "Kingsnakes",
+      "Racers"
+    ],
+    "notes": "NDOW species information covers Nevada rattlesnakes including sidewinder.",
+    "species_links": [
+      "sidewinder"
+    ]
+  },
+  {
+    "slug": "new-hampshire",
+    "name": "New Hampshire",
+    "agency": "New Hampshire Fish and Game Department",
+    "agency_url": "https://www.wildlife.state.nh.us/",
+    "venomous": [
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Milk snake",
+      "Racers"
+    ],
+    "notes": "NH Fish and Game: only one venomous snake, the timber rattlesnake, which is protected by law.",
+    "species_links": [
+      "timber-rattlesnake",
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "new-jersey",
+    "name": "New Jersey",
+    "agency": "NJDEP Division of Fish and Wildlife",
+    "agency_url": "https://dep.nj.gov/njfw/",
+    "venomous": [
+      "Northern copperhead",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Rat snakes",
+      "Watersnakes"
+    ],
+    "notes": "NJDEP Endangered and Nongame Species Program brochure lists these two venomous snakes.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "new-mexico",
+    "name": "New Mexico",
+    "agency": "New Mexico Poison and Drug Information Center",
+    "agency_url": "https://nmpoisoncenter.unm.edu/",
+    "venomous": [
+      "Rattlesnakes (multiple species)",
+      "Coral snake"
+    ],
+    "common": [
+      "Gopher snakes",
+      "Kingsnakes",
+      "Racers"
+    ],
+    "notes": "NM Poison Center: the two types of venomous snakes are rattlesnakes and the coral snake; rattlesnakes are most common.",
+    "species_links": [
+      "sidewinder"
+    ]
+  },
+  {
+    "slug": "new-york",
+    "name": "New York",
+    "agency": "New York State DEC",
+    "agency_url": "https://dec.ny.gov/",
+    "venomous": [
+      "Northern copperhead",
+      "Eastern massasauga",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Milk snake",
+      "Rat snakes"
+    ],
+    "notes": "NYSDEC Conservationist sampler lists these three venomous snakes.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake",
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "north-carolina",
+    "name": "North Carolina",
+    "agency": "N.C. Wildlife Resources Commission",
+    "agency_url": "https://www.ncwildlife.org/",
+    "venomous": [
+      "Carolina pygmy rattlesnake",
+      "Copperhead",
+      "Eastern coral snake",
+      "Eastern cottonmouth",
+      "Eastern diamondback rattlesnake",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Corn snake",
+      "Rat snakes",
+      "Racers"
+    ],
+    "notes": "NCWRC species pages cover these venomous snakes.",
+    "species_links": [
+      "copperhead",
+      "eastern-coral-snake",
+      "cottonmouth",
+      "eastern-diamondback-rattlesnake",
+      "timber-rattlesnake",
+      "corn-snake"
+    ]
+  },
+  {
+    "slug": "north-dakota",
+    "name": "North Dakota",
+    "agency": "North Dakota Game and Fish Department",
+    "agency_url": "https://gf.nd.gov/",
+    "venomous": [
+      "Prairie rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Bullsnake",
+      "Racers"
+    ],
+    "notes": "NDGF: prairie rattlesnake is North Dakota's only venomous snake.",
+    "species_links": []
+  },
+  {
+    "slug": "ohio",
+    "name": "Ohio",
+    "agency": "Ohio Department of Natural Resources Division of Wildlife",
+    "agency_url": "https://ohiodnr.gov/",
+    "venomous": [
+      "Eastern copperhead",
+      "Massasauga",
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Racers",
+      "Watersnakes"
+    ],
+    "notes": "ODNR Reptiles of Ohio field guide: only three venomous snake species.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "oklahoma",
+    "name": "Oklahoma",
+    "agency": "Oklahoma Department of Wildlife Conservation",
+    "agency_url": "https://www.wildlifedepartment.com/",
+    "venomous": [
+      "Copperhead",
+      "Cottonmouth",
+      "Western diamondback rattlesnake",
+      "Timber rattlesnake",
+      "Prairie rattlesnake",
+      "Massasauga",
+      "Pygmy rattlesnake",
+      "Broad-banded copperhead"
+    ],
+    "common": [
+      "Bullsnake",
+      "Racers",
+      "Rat snakes"
+    ],
+    "notes": "ODWC field guide accounts cover Oklahoma's venomous snakes.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "oregon",
+    "name": "Oregon",
+    "agency": "Oregon Department of Fish and Wildlife",
+    "agency_url": "https://www.dfw.state.or.us/",
+    "venomous": [
+      "Western rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Gopher snakes",
+      "Racers"
+    ],
+    "notes": "ODFW Living with Wildlife: Snakes discusses western rattlesnake as Oregon's venomous snake.",
+    "species_links": []
+  },
+  {
+    "slug": "pennsylvania",
+    "name": "Pennsylvania",
+    "agency": "Pennsylvania Fish and Boat Commission",
+    "agency_url": "https://www.fishandboat.com/",
+    "venomous": [
+      "Eastern copperhead",
+      "Timber rattlesnake",
+      "Eastern massasauga"
+    ],
+    "common": [
+      "Garter snakes",
+      "Rat snakes",
+      "Watersnakes"
+    ],
+    "notes": "PFBC: only three venomous snakes native to Pennsylvania.",
+    "species_links": [
+      "copperhead",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "rhode-island",
+    "name": "Rhode Island",
+    "agency": "Rhode Island DEM Division of Fish and Wildlife",
+    "agency_url": "https://dem.ri.gov/",
+    "venomous": [],
+    "common": [
+      "Garter snakes",
+      "Milk snake",
+      "Racers"
+    ],
+    "notes": "Rhode Island DEM: there are no venomous snakes in Rhode Island.",
+    "species_links": [
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "south-carolina",
+    "name": "South Carolina",
+    "agency": "South Carolina Department of Natural Resources",
+    "agency_url": "https://www.dnr.sc.gov/",
+    "venomous": [
+      "Timber rattlesnake",
+      "Copperhead",
+      "Cottonmouth",
+      "Eastern coral snake",
+      "Eastern diamondback rattlesnake",
+      "Pigmy rattlesnake"
+    ],
+    "common": [
+      "Corn snake",
+      "Rat snakes",
+      "Racers"
+    ],
+    "notes": "SCDNR reptile FAQs list these venomous snakes.",
+    "species_links": [
+      "timber-rattlesnake",
+      "copperhead",
+      "cottonmouth",
+      "eastern-coral-snake",
+      "eastern-diamondback-rattlesnake",
+      "corn-snake"
+    ]
+  },
+  {
+    "slug": "south-dakota",
+    "name": "South Dakota",
+    "agency": "National Park Service (Jewel Cave NM) / state wildlife context",
+    "agency_url": "https://www.nps.gov/jeca/",
+    "venomous": [
+      "Prairie rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Bullsnake",
+      "Racers"
+    ],
+    "notes": "NPS: prairie rattlesnakes are the only venomous snakes in South Dakota.",
+    "species_links": []
+  },
+  {
+    "slug": "tennessee",
+    "name": "Tennessee",
+    "agency": "Tennessee Wildlife Resources Agency",
+    "agency_url": "https://www.tn.gov/twra.html",
+    "venomous": [
+      "Copperhead",
+      "Cottonmouth",
+      "Timber rattlesnake",
+      "Pygmy rattlesnake"
+    ],
+    "common": [
+      "Rat snakes",
+      "Racers",
+      "Garter snakes"
+    ],
+    "notes": "TWRA Watchable Wildlife snake accounts cover these venomous species.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "texas",
+    "name": "Texas",
+    "agency": "Texas Parks and Wildlife Department",
+    "agency_url": "https://tpwd.texas.gov/",
+    "venomous": [
+      "Copperhead",
+      "Cottonmouth",
+      "Western diamondback rattlesnake",
+      "Timber rattlesnake",
+      "Rock rattlesnake",
+      "Black-tailed rattlesnake",
+      "Mojave rattlesnake",
+      "Prairie rattlesnake",
+      "Massasauga",
+      "Pygmy rattlesnake",
+      "Texas coral snake"
+    ],
+    "common": [
+      "Rat snakes",
+      "Racers",
+      "Garter snakes"
+    ],
+    "notes": "TPWD venomous snake safety pages cover Texas's diverse venomous snake fauna.",
+    "species_links": [
+      "copperhead",
+      "cottonmouth",
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "utah",
+    "name": "Utah",
+    "agency": "Utah Division of Wildlife Resources",
+    "agency_url": "https://wildlife.utah.gov/",
+    "venomous": [
+      "Western rattlesnake",
+      "Prairie rattlesnake",
+      "Mojave rattlesnake",
+      "Sidewinder",
+      "Southwestern speckled rattlesnake"
+    ],
+    "common": [
+      "Gopher snakes",
+      "Racers",
+      "Garter snakes"
+    ],
+    "notes": "Utah DWR spring/summer rattlesnake guidance lists these rattlesnakes.",
+    "species_links": [
+      "sidewinder"
+    ]
+  },
+  {
+    "slug": "vermont",
+    "name": "Vermont",
+    "agency": "Vermont Fish and Wildlife Department",
+    "agency_url": "https://vtfishandwildlife.com/",
+    "venomous": [
+      "Timber rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Milk snake",
+      "Racers"
+    ],
+    "notes": "Vermont Fish & Wildlife: one venomous snake, the timber rattlesnake — state endangered, legally protected, restricted to western Rutland County.",
+    "species_links": [
+      "timber-rattlesnake",
+      "common-garter-snake"
+    ]
+  },
+  {
+    "slug": "virginia",
+    "name": "Virginia",
+    "agency": "Virginia Department of Wildlife Resources",
+    "agency_url": "https://dwr.virginia.gov/",
+    "venomous": [
+      "Timber / canebrake rattlesnake",
+      "Eastern copperhead",
+      "Northern cottonmouth"
+    ],
+    "common": [
+      "Rat snakes",
+      "Racers",
+      "Garter snakes"
+    ],
+    "notes": "Virginia DWR materials list these venomous snakes.",
+    "species_links": [
+      "timber-rattlesnake",
+      "copperhead",
+      "cottonmouth"
+    ]
+  },
+  {
+    "slug": "washington",
+    "name": "Washington",
+    "agency": "Washington Department of Fish and Wildlife",
+    "agency_url": "https://wdfw.wa.gov/",
+    "venomous": [
+      "Western rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Gopher snakes",
+      "Racers"
+    ],
+    "notes": "WDFW species page covers western rattlesnake as Washington's venomous rattlesnake.",
+    "species_links": []
+  },
+  {
+    "slug": "west-virginia",
+    "name": "West Virginia",
+    "agency": "West Virginia Division of Natural Resources",
+    "agency_url": "https://wvdnr.gov/",
+    "venomous": [
+      "Timber rattlesnake",
+      "Eastern copperhead"
+    ],
+    "common": [
+      "Garter snakes",
+      "Rat snakes",
+      "Racers"
+    ],
+    "notes": "WVDNR: two venomous snake species — timber rattlesnake and eastern copperhead.",
+    "species_links": [
+      "timber-rattlesnake",
+      "copperhead"
+    ]
+  },
+  {
+    "slug": "wisconsin",
+    "name": "Wisconsin",
+    "agency": "University of Wisconsin-Extension",
+    "agency_url": "https://extension.wisc.edu/",
+    "venomous": [
+      "Timber rattlesnake",
+      "Eastern massasauga"
+    ],
+    "common": [
+      "Garter snakes",
+      "Racers",
+      "Watersnakes"
+    ],
+    "notes": "UW-Extension Outdoor Hazards guide: only two of Wisconsin's 20-plus snake species are venomous.",
+    "species_links": [
+      "timber-rattlesnake"
+    ]
+  },
+  {
+    "slug": "wyoming",
+    "name": "Wyoming",
+    "agency": "Wyoming Game and Fish Department",
+    "agency_url": "https://wgfd.wyo.gov/",
+    "venomous": [
+      "Prairie rattlesnake",
+      "Midget faded rattlesnake"
+    ],
+    "common": [
+      "Garter snakes",
+      "Bullsnake",
+      "Racers"
+    ],
+    "notes": "WGFD reptile materials note rattlesnakes in many parts of Wyoming.",
+    "species_links": []
+  }
+]
