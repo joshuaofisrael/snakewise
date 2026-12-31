@@ -1,0 +1,847 @@
+[
+  {
+    "slug": "paradise-flying-snake",
+    "common": "Paradise flying snake",
+    "scientific": "Chrysopelea paradisi",
+    "keep_url": "/blog/paradise-flying-snake.html",
+    "lead": "The paradise flying snake (<i>Chrysopelea paradisi</i>) glides. It does not fly. In a 2005 study, snakes that jumped from a branch 9.62 m up travelled a mean of 10.1 m horizontally, after flattening the body and sending waves down it.",
+    "range": "Southeast Asia: Thailand (including Phuket), Myanmar, peninsular and East Malaysia, Singapore, Brunei, Indonesia, the Philippines and India's Andaman Islands (Reptile Database, checked 20 Nov 2026).",
+    "size": "In the 2005 glide study, 14 snakes ranged from 31.0 to 86.5 cm snout–vent length and from 3.0 to 82.7 g (Socha, O'Dempsey & LaBarbera 2005).",
+    "venom": "Colubridae. This page does not rate medical risk of a bite; treat every snake as potentially dangerous.",
+    "habitat": "Fully arboreal; lowland rainforest canopy (Reptile Database citing Harrington et al. 2018; Socha 2005).",
+    "conservation": "Not stated on the sources opened for the 20 Nov 2026 recheck. Check the IUCN Red List for the current assessment.",
+    "body_extra": "existing",
+    "sources": [
+      {
+        "name": "Socha, O'Dempsey & LaBarbera (2005) Journal of Experimental Biology",
+        "url": "https://doi.org/10.1242/jeb.01579"
+      },
+      {
+        "name": "Socha (2006) Journal of Experimental Biology",
+        "url": "https://doi.org/10.1242/jeb.02381"
+      },
+      {
+        "name": "Yeaton et al. (2020) Nature Physics",
+        "url": "https://doi.org/10.1038/s41567-020-0935-4"
+      },
+      {
+        "name": "The Reptile Database: Chrysopelea paradisi",
+        "url": "https://reptile-database.reptarium.cz/species?genus=Chrysopelea&species=paradisi"
+      }
+    ],
+    "related_blog": "/blog/paradise-flying-snake.html",
+    "image": {
+      "src": "/img/ai/home-wetland-dawn.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "A wetland at dawn, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "corn-snake",
+    "common": "Corn snake",
+    "scientific": "Pantherophis guttatus",
+    "lead": "The corn snake (<i>Pantherophis guttatus</i>) is a non-venomous North American rat snake. Animal Diversity Web gives adult lengths of about 70 to 120 cm for the combined sexes and lists the species as Least Concern on the IUCN Red List.",
+    "range": "Eastern and southern central United States into northern Mexico (Animal Diversity Web).",
+    "size": "About 70 to 120 cm adult length for the combined sexes; hatchlings about 20 to 35 cm (Animal Diversity Web).",
+    "venom": "Non-venomous constrictor (Animal Diversity Web).",
+    "habitat": "Deciduous forests, rocky regions, fields and grasslands; often near human structures (Animal Diversity Web).",
+    "conservation": "IUCN Red List: Least Concern (reported by Animal Diversity Web).",
+    "sections": [
+      [
+        "Where does the corn snake live?",
+        "Corn snakes occupy a wide band of the eastern and southern United States and reach into northern Mexico. They use deciduous forest, rocky cover, fields and grassland, and they often turn up around barns and other buildings where rodents are common (Animal Diversity Web)."
+      ],
+      [
+        "How big is a corn snake?",
+        "Animal Diversity Web reports adult lengths of about 70 to 120 cm for the combined sexes. Snakes from warmer climates tend to be shorter. Hatchlings measure about 20 to 35 cm."
+      ],
+      [
+        "Is a corn snake venomous?",
+        "No. ADW describes corn snakes as non-venomous constrictors that subdue small prey by constriction. They are still wild animals: do not handle a wild snake, and treat every identification as uncertain. Compare lookalikes in our <a href=\"/blog/baby-copperhead-identification.html\">baby copperhead identification</a> guide and the <a href=\"/venomous-or-not.html#north-america\">North America ID table</a>."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Animal Diversity Web: Pantherophis guttatus",
+        "url": "https://animaldiversity.org/accounts/Pantherophis_guttatus/"
+      },
+      {
+        "name": "IUCN Red List (via ADW listing)",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/baby-copperhead-identification.html",
+    "image": {
+      "src": "/img/photos/corn-snake.webp",
+      "w": 600,
+      "h": 654,
+      "alt": "Close-up of an orange corn snake looking at the camera with its red forked tongue out",
+      "ai": false,
+      "credit": "Linda Tanner, CC BY 2.0"
+    }
+  },
+  {
+    "slug": "eastern-diamondback-rattlesnake",
+    "common": "Eastern diamondback rattlesnake",
+    "scientific": "Crotalus adamanteus",
+    "lead": "The eastern diamondback rattlesnake (<i>Crotalus adamanteus</i>) is a large pit viper endemic to the southeastern United States. Florida Fish and Wildlife Conservation Commission lists it among Florida's six venomous snake species.",
+    "range": "Southeastern United States coastal plain (species account summaries; FWC includes it on Florida's venomous list).",
+    "size": "Typically about 1.2–2 m as an adult on SnakeWise's sourced comparison table; large individuals are among the heaviest venomous snakes in the Americas.",
+    "venom": "Venomous pit viper. FWC lists it among Florida's medically important venomous snakes.",
+    "habitat": "Pine flatwoods, coastal dunes, scrub and similar open habitats in the southeastern coastal plain.",
+    "conservation": "Check the IUCN Red List for the current assessment; several state agencies treat the species as a conservation concern.",
+    "sections": [
+      [
+        "Is the eastern diamondback venomous?",
+        "Yes. It is a pit viper with a rattle. FWC names it among Florida's six venomous snakes. Keep your distance and never attempt to handle or kill one. See <a href=\"/safety.html\">snake safety</a>."
+      ],
+      [
+        "Where does it live?",
+        "The species is endemic to the southeastern United States. State wildlife agencies in the Southeast include it on venomous-snake lists (for example FWC in Florida)."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Florida Fish and Wildlife Conservation Commission: Living with Snakes",
+        "url": "https://myfwc.com/wildlifehabitats/wildlife/snake/"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "image": {
+      "src": "/img/ai/species-header-rock.webp",
+      "w": 1280,
+      "h": 720,
+      "alt": "A patterned snake loosely coiled on a sun-warmed rock, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "copperhead",
+    "common": "Copperhead",
+    "scientific": "Agkistrodon contortrix",
+    "lead": "The copperhead (<i>Agkistrodon contortrix</i>) is a venomous pit viper of eastern and central North America. Multiple state wildlife agencies list it as a native venomous species; young snakes often show a yellow or greenish tail tip.",
+    "range": "Eastern and central United States (state wildlife agencies across the East and Midwest list copperheads among native venomous snakes).",
+    "size": "Typically under about 1 m as an adult; see state field guides for local size notes.",
+    "venom": "Venomous. State agencies including CT DEEP, MassWildlife, Delaware DNREC, Pennsylvania Fish and Boat Commission and others list copperheads as venomous.",
+    "habitat": "Woodland edges, rocky hillsides, forest litter and similar cover; local habitat notes vary by state field guide.",
+    "conservation": "Common in much of its range; some northeastern populations are state-listed (for example MassWildlife treats copperhead as state endangered). Check your state agency.",
+    "sections": [
+      [
+        "How do you tell a copperhead from a corn snake?",
+        "Copperheads have hourglass-shaped crossbands that are narrow on the back and wide on the sides. Young copperheads often have a bright yellow or greenish tail tip. Corn snakes are non-venomous constrictors. Read the <a href=\"/blog/baby-copperhead-identification.html\">baby copperhead identification</a> guide and keep distance from any uncertain snake."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Connecticut DEEP: Snakes of Connecticut",
+        "url": "https://portal.ct.gov/deep/wildlife/learn-about-wildlife/snakes-of-connecticut"
+      },
+      {
+        "name": "MassWildlife: Snakes of Massachusetts",
+        "url": "https://www.mass.gov/info-details/snakes-of-massachusetts"
+      },
+      {
+        "name": "SnakeWise baby copperhead identification (sourced)",
+        "url": "https://snakewise.org/blog/baby-copperhead-identification.html"
+      }
+    ],
+    "related_blog": "/blog/baby-copperhead-identification.html",
+    "image": {
+      "src": "/img/ai/post-garter-snake.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "A patterned snake in leaf litter, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "cottonmouth",
+    "common": "Cottonmouth",
+    "scientific": "Agkistrodon piscivorus",
+    "lead": "The cottonmouth (<i>Agkistrodon piscivorus</i>), also called the water moccasin, is a venomous semiaquatic pit viper of the southeastern United States. Florida FWC and other southeastern wildlife agencies list it among native venomous snakes.",
+    "range": "Southeastern United States wetlands and waterways (FWC; other southeastern state wildlife agencies).",
+    "size": "Heavy-bodied; adults commonly about 0.6–1.2 m depending on population — confirm local sizes in state field guides.",
+    "venom": "Venomous. FWC and other southeastern agencies list cottonmouths as venomous.",
+    "habitat": "Swamps, marshes, lakeshores, rivers and other wetlands; may bask near water.",
+    "conservation": "Check the IUCN Red List and your state agency for current status.",
+    "sections": [
+      [
+        "Cottonmouth or watersnake?",
+        "Harmless watersnakes are often mistaken for cottonmouths. Cottonmouths are heavy-bodied pit vipers that may show a white mouth lining when threatened. If you cannot identify a snake near water, keep your distance. See the <a href=\"/venomous-or-not.html#north-america\">North America ID guide</a>."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Florida FWC: Living with Snakes",
+        "url": "https://myfwc.com/wildlifehabitats/wildlife/snake/"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "image": {
+      "src": "/img/ai/home-wetland-dawn.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Wetland habitat at dawn, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "eastern-coral-snake",
+    "common": "Eastern coral snake",
+    "scientific": "Micrurus fulvius",
+    "lead": "The eastern coral snake (<i>Micrurus fulvius</i>) is a highly venomous elapid of the southeastern United States. Florida FWC lists it among the state's six venomous snake species. In the US, the \"red touches yellow\" banding rhyme applies only to native coral snakes — not to snakes elsewhere.",
+    "range": "Southeastern United States (FWC and other southeastern agencies).",
+    "size": "Slender; typically under about 1 m. Confirm local size ranges in state field guides.",
+    "venom": "Highly venomous (elapid). FWC lists eastern coral snake as venomous.",
+    "habitat": "Wooded, brushy and sandy habitats; often secretive and underground.",
+    "conservation": "Check the IUCN Red List and state agencies for current status.",
+    "sections": [
+      [
+        "Coral snake vs milk snake",
+        "In the United States, coral snakes have red bands touching yellow bands; many harmless mimics have red bands touching black. This rhyme fails outside the US. Never handle a banded snake to test a rhyme. See <a href=\"/venomous-or-not.html#north-america\">North America ID</a>."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Florida FWC: Living with Snakes",
+        "url": "https://myfwc.com/wildlifehabitats/wildlife/snake/"
+      },
+      {
+        "name": "SnakeWise venomous-or-not North America table",
+        "url": "https://snakewise.org/venomous-or-not.html#north-america"
+      }
+    ],
+    "image": {
+      "src": "/img/ai/blog-forest-floor.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Forest floor habitat, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "burmese-python",
+    "common": "Burmese python",
+    "scientific": "Python bivittatus",
+    "lead": "The Burmese python (<i>Python bivittatus</i>) is a large non-venomous constrictor native to Southeast Asia. It is listed as Vulnerable on the IUCN Red List and is a major invasive predator in South Florida (USGS, NPS, Florida Museum sources cited on our Everglades page).",
+    "range": "Native to Southeast Asia; invasive and established in South Florida (USGS / NPS / Florida Museum, as cited on SnakeWise).",
+    "size": "One of the largest snake species; large adults can exceed several metres. Exact wild maxima vary by source — see our Everglades and removal-study posts for measured program data.",
+    "venom": "Non-venomous constrictor.",
+    "habitat": "In native range: forests and wetlands. In Florida: Everglades and South Florida ecosystems.",
+    "conservation": "IUCN Red List: Vulnerable (native range). In Florida it is managed as an invasive species.",
+    "sections": [
+      [
+        "Why are there Burmese pythons in the Everglades?",
+        "See our sourced explainer: <a href=\"/blog/why-are-there-burmese-pythons-in-the-everglades.html\">Why are there Burmese pythons in the Everglades?</a>"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: Burmese pythons in the Everglades (USGS, NPS, Florida Museum)",
+        "url": "https://snakewise.org/blog/why-are-there-burmese-pythons-in-the-everglades.html"
+      },
+      {
+        "name": "IUCN Red List search: Python bivittatus",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/why-are-there-burmese-pythons-in-the-everglades.html",
+    "image": {
+      "src": "/img/ai/post-everglades.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Everglades wetland habitat, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "reticulated-python",
+    "common": "Reticulated python",
+    "scientific": "Malayopython reticulatus",
+    "lead": "The reticulated python (<i>Malayopython reticulatus</i>) is native to South and Southeast Asia. The mainland form is often cited as the world's longest snake. See our sourced longest-snake article for record discussion.",
+    "range": "South and Southeast Asia.",
+    "size": "Often cited as the longest snake species, with records over 6–7 m (see our longest-snake article and sources there).",
+    "venom": "Non-venomous constrictor.",
+    "habitat": "Forests, woodlands and areas near water in its native range.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "Is it the longest snake?",
+        "<a href=\"/blog/what-is-the-longest-snake-in-the-world.html\">What is the longest snake in the world?</a> reviews the reticulated python's length records with sources."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: longest snake in the world",
+        "url": "https://snakewise.org/blog/what-is-the-longest-snake-in-the-world.html"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/what-is-the-longest-snake-in-the-world.html",
+    "image": {
+      "src": "/img/ai/home-ball-python.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "A large python-like snake, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "green-anaconda",
+    "common": "Green anaconda",
+    "scientific": "Eunectes murinus",
+    "lead": "The green anaconda (<i>Eunectes murinus</i>) is a large non-venomous boa of northern South America, often cited as the heaviest snake. It spends much of its time in water.",
+    "range": "Northern South America.",
+    "size": "Among the heaviest snakes; large individuals may exceed 200 kg (see species comparison notes on SnakeWise).",
+    "venom": "Non-venomous constrictor.",
+    "habitat": "Swamps, marshes and slow rivers.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "Heaviest vs longest",
+        "Length records usually favour the reticulated python; mass records usually favour the green anaconda. Both are non-venomous constrictors."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "IUCN Red List search: Eunectes murinus",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "name": "SnakeWise species comparison table",
+        "url": "https://snakewise.org/species.html"
+      }
+    ],
+    "image": {
+      "src": "/img/ai/home-wetland-dawn.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Wetland habitat, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "king-cobra",
+    "common": "King cobra",
+    "scientific": "Ophiophagus hannah",
+    "lead": "The king cobra (<i>Ophiophagus hannah</i>) is the world's longest venomous snake and the only snake known to build a nest for its eggs. See our nest-building article for peer-reviewed sources.",
+    "range": "South and Southeast Asia.",
+    "size": "Often over 3 m; record lengths approach about 5.5–5.85 m depending on the source (see nest article and species page).",
+    "venom": "Venomous (elapid).",
+    "habitat": "Forests and bamboo thickets; varies across its wide Asian range.",
+    "conservation": "Check the IUCN Red List for the current assessment of the king cobra complex.",
+    "sections": [
+      [
+        "Do king cobras build nests?",
+        "Yes. <a href=\"/blog/how-do-king-cobras-build-nests.html\">How do king cobras build nests?</a> summarises the peer-reviewed nest research."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: how king cobras build nests",
+        "url": "https://snakewise.org/blog/how-do-king-cobras-build-nests.html"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/how-do-king-cobras-build-nests.html",
+    "image": {
+      "src": "/img/ai/post-nest-acacia.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Acacia-like nest habitat illustration",
+      "ai": true
+    }
+  },
+  {
+    "slug": "black-mamba",
+    "common": "Black mamba",
+    "scientific": "Dendroaspis polylepis",
+    "lead": "The black mamba (<i>Dendroaspis polylepis</i>) is a highly venomous elapid of sub-Saharan Africa, named for the black lining of its mouth rather than its grey-brown body. See our speed article for measured burst figures.",
+    "range": "Sub-Saharan Africa.",
+    "size": "Typically about 2–3 m as an adult.",
+    "venom": "Highly venomous (elapid).",
+    "habitat": "Savanna, woodland and rocky hills in parts of sub-Saharan Africa.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "How fast is a black mamba?",
+        "<a href=\"/blog/how-fast-is-a-black-mamba.html\">How fast is a black mamba?</a> covers measured burst speeds versus myths."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: how fast is a black mamba",
+        "url": "https://snakewise.org/blog/how-fast-is-a-black-mamba.html"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/how-fast-is-a-black-mamba.html",
+    "image": {
+      "src": "/img/ai/post-black-mamba-speed.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "A dark mamba-like snake on rocky ground, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "inland-taipan",
+    "common": "Inland taipan",
+    "scientific": "Oxyuranus microlepidotus",
+    "lead": "The inland taipan (<i>Oxyuranus microlepidotus</i>) of central Australia has the most toxic venom of any land snake in standard lab tests, yet it is reclusive and bites on people are very rare. See our taipan article for sources.",
+    "range": "Central Australia.",
+    "size": "About 1.8–2.5 m typical adult length (species comparison table).",
+    "venom": "Extremely venomous (elapid).",
+    "habitat": "Arid and semi-arid cracking-clay plains and similar habitats in central Australia.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "How venomous is the inland taipan?",
+        "<a href=\"/blog/how-venomous-is-the-inland-taipan.html\">How venomous is the inland taipan?</a> reviews the lab toxicity figures and bite rarity with sources."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: how venomous is the inland taipan",
+        "url": "https://snakewise.org/blog/how-venomous-is-the-inland-taipan.html"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/how-venomous-is-the-inland-taipan.html",
+    "image": {
+      "src": "/img/ai/home-desert-tracks.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Desert tracks, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "gaboon-viper",
+    "common": "Gaboon viper",
+    "scientific": "Bitis gabonica",
+    "lead": "The Gaboon viper (<i>Bitis gabonica</i>) of Central and West African forests is a heavy-bodied viper with the longest fangs of any snake — up to about 5 cm. See our fangs article for sources.",
+    "range": "Central and West Africa.",
+    "size": "About 1.2–1.8 m typical; very heavy-bodied.",
+    "venom": "Venomous (viper).",
+    "habitat": "Rainforest and forest-edge leaf litter.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "Longest fangs",
+        "<a href=\"/blog/which-snake-has-the-longest-fangs.html\">Which snake has the longest fangs?</a> covers Gaboon viper fang length with sources."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: longest fangs",
+        "url": "https://snakewise.org/blog/which-snake-has-the-longest-fangs.html"
+      },
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "related_blog": "/blog/which-snake-has-the-longest-fangs.html",
+    "image": {
+      "src": "/img/ai/blog-forest-floor.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Forest floor leaf litter, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "brahminy-blind-snake",
+    "common": "Brahminy blind snake",
+    "scientific": "Indotyphlops braminus",
+    "lead": "The Brahminy blind snake (<i>Indotyphlops braminus</i>) is a tiny non-venomous burrower. All known individuals are female and reproduce by obligate parthenogenesis. See our reproduction article for chromosome and genome sources.",
+    "range": "Widely introduced worldwide; originally Asia/Africa region (see article sources).",
+    "size": "About 10–15 cm.",
+    "venom": "Non-venomous.",
+    "habitat": "Soil, leaf litter, flowerpots and other moist microhabitats.",
+    "conservation": "Widely introduced; check IUCN for formal assessment details.",
+    "sections": [
+      [
+        "Can it reproduce without mating?",
+        "Yes. <a href=\"/blog/can-snakes-reproduce-without-mating.html\">Can snakes reproduce without mating?</a> covers the peer-reviewed evidence."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: can snakes reproduce without mating",
+        "url": "https://snakewise.org/blog/can-snakes-reproduce-without-mating.html"
+      }
+    ],
+    "related_blog": "/blog/can-snakes-reproduce-without-mating.html",
+    "image": {
+      "src": "/img/ai/blog-forest-floor.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Forest floor soil habitat, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "yellow-bellied-sea-snake",
+    "common": "Yellow-bellied sea snake",
+    "scientific": "Hydrophis platurus",
+    "lead": "The yellow-bellied sea snake (<i>Hydrophis platurus</i>) lives its whole life at sea in tropical oceans and can take up some oxygen through its skin. Hawaii agencies warn that it is venomous if it washes ashore. See our breathing article for measured skin uptake.",
+    "range": "Tropical Indian and Pacific Oceans; rarely reported in Hawaiian waters (Hawaii DLNR / HDOA).",
+    "size": "About 0.7–1 m typical.",
+    "venom": "Venomous sea snake. Hawaii Department of Agriculture warns not to touch sea snakes that wash ashore.",
+    "habitat": "Open ocean surface waters and slicks.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "How do sea snakes breathe through their skin?",
+        "<a href=\"/blog/how-do-sea-snakes-breathe-through-their-skin.html\">How do sea snakes breathe through their skin?</a> reviews the physiology papers."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: sea snake cutaneous breathing",
+        "url": "https://snakewise.org/blog/how-do-sea-snakes-breathe-through-their-skin.html"
+      },
+      {
+        "name": "Hawaii Department of Agriculture sea snake advisory (via stateswildlife Hawaii notes)",
+        "url": "https://hdoa.hawaii.gov/"
+      }
+    ],
+    "related_blog": "/blog/how-do-sea-snakes-breathe-through-their-skin.html",
+    "image": {
+      "src": "/img/ai/post-snake-swim.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "A snake swimming near the surface, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "barbados-threadsnake",
+    "common": "Barbados threadsnake",
+    "scientific": "Tetracheilostoma carlae",
+    "lead": "The Barbados threadsnake (<i>Tetracheilostoma carlae</i>) is one of the smallest known snakes, roughly 10 cm long. See our smallest-snake article for sources.",
+    "range": "Barbados.",
+    "size": "About 10 cm.",
+    "venom": "Non-venomous.",
+    "habitat": "Soil and leaf litter on Barbados.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "Smallest snake?",
+        "<a href=\"/blog/what-is-the-smallest-snake-in-the-world.html\">What is the smallest snake in the world?</a>"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: smallest snake in the world",
+        "url": "https://snakewise.org/blog/what-is-the-smallest-snake-in-the-world.html"
+      }
+    ],
+    "related_blog": "/blog/what-is-the-smallest-snake-in-the-world.html",
+    "image": {
+      "src": "/img/ai/blog-forest-floor.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Leaf litter habitat, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "common-garter-snake",
+    "common": "Common garter snake",
+    "scientific": "Thamnophis sirtalis",
+    "lead": "The common garter snake (<i>Thamnophis sirtalis</i>) is a widespread North American snake. The red-sided subspecies forms famous spring mating balls at Manitoba's Narcisse dens. Maine IFW notes that like all Maine snakes it is non-venomous.",
+    "range": "Widely across North America (state wildlife agencies).",
+    "size": "Typically about 0.5–1 m depending on population.",
+    "venom": "Not medically significant to people; Maine IFW and many state agencies treat garter snakes as non-venomous. Still do not handle wild snakes.",
+    "habitat": "Wetlands, meadows, forest edges and gardens.",
+    "conservation": "Generally secure; check local state lists for subspecies.",
+    "sections": [
+      [
+        "Mating balls",
+        "<a href=\"/blog/why-do-garter-snakes-form-mating-balls.html\">Why do garter snakes form mating balls?</a> covers Narcisse dens research."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: garter snake mating balls",
+        "url": "https://snakewise.org/blog/why-do-garter-snakes-form-mating-balls.html"
+      },
+      {
+        "name": "Maine IFW snake pages",
+        "url": "https://www.maine.gov/ifw/"
+      }
+    ],
+    "related_blog": "/blog/why-do-garter-snakes-form-mating-balls.html",
+    "image": {
+      "src": "/img/photos/eastern-garter-snake.webp",
+      "w": 800,
+      "h": 533,
+      "alt": "Eastern garter snake",
+      "ai": false,
+      "credit": "See /credits/"
+    }
+  },
+  {
+    "slug": "sidewinder",
+    "common": "Sidewinder",
+    "scientific": "Crotalus cerastes",
+    "lead": "The sidewinder (<i>Crotalus cerastes</i>) is a venomous rattlesnake of southwestern US deserts that moves with a distinctive sidewinding gait. Arizona Game and Fish and other southwestern agencies list sidewinders among native rattlesnakes.",
+    "range": "Southwestern United States deserts (Arizona Game and Fish and other southwestern sources).",
+    "size": "Relatively small rattlesnake; see movement article for study animals.",
+    "venom": "Venomous rattlesnake.",
+    "habitat": "Sand dunes and desert flats.",
+    "conservation": "Check the IUCN Red List for the current assessment.",
+    "sections": [
+      [
+        "How do sidewinders move?",
+        "<a href=\"/blog/how-do-sidewinders-move.html\">How do sidewinders move?</a> reviews the kinematics papers."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: how sidewinders move",
+        "url": "https://snakewise.org/blog/how-do-sidewinders-move.html"
+      },
+      {
+        "name": "Arizona Game and Fish Department field guides",
+        "url": "https://www.azgfd.com/"
+      }
+    ],
+    "related_blog": "/blog/how-do-sidewinders-move.html",
+    "image": {
+      "src": "/img/ai/home-desert-tracks.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Desert sand tracks, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "ball-python",
+    "common": "Ball python",
+    "scientific": "Python regius",
+    "lead": "The ball python (<i>Python regius</i>) is a non-venomous African python popular in the pet trade. Smithsonian's National Zoo and similar zoo accounts describe it as a constrictor of West and Central African grasslands and forests.",
+    "range": "West and Central Africa.",
+    "size": "Typically about 0.9–1.5 m as an adult in captivity accounts used on our pets page.",
+    "venom": "Non-venomous constrictor.",
+    "habitat": "Grasslands, shrublands and open forests.",
+    "conservation": "Check the IUCN Red List for the current assessment (often listed Near Threatened in recent assessments — verify on IUCN).",
+    "sections": [
+      [
+        "Pet basics",
+        "See <a href=\"/pets.html\">pet snakes for beginners</a> for enclosure and care framing with zoo sources."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise pets page (Smithsonian / zoo sources)",
+        "url": "https://snakewise.org/pets.html"
+      },
+      {
+        "name": "IUCN Red List search: Python regius",
+        "url": "https://www.iucnredlist.org/"
+      }
+    ],
+    "image": {
+      "src": "/img/photos/ball-python.webp",
+      "w": 800,
+      "h": 533,
+      "alt": "Ball python",
+      "ai": false,
+      "credit": "See /credits/"
+    }
+  },
+  {
+    "slug": "timber-rattlesnake",
+    "common": "Timber rattlesnake",
+    "scientific": "Crotalus horridus",
+    "lead": "The timber rattlesnake (<i>Crotalus horridus</i>), including the canebrake form in the South, is a venomous pit viper of the eastern United States. Many state agencies list it as venomous; several northeastern states list it as endangered or of special concern.",
+    "range": "Eastern United States (state wildlife agencies from New England to the South and Midwest).",
+    "size": "Large rattlesnake; adults often about 0.9–1.5 m depending on population.",
+    "venom": "Venomous. Listed as venomous by Pennsylvania Fish and Boat Commission, MassWildlife, Vermont Fish & Wildlife, FWC and many others.",
+    "habitat": "Deciduous forests, rocky ridges and, in the South, lowland woods (canebrake).",
+    "conservation": "Secure in parts of the South; endangered or of special concern in several northeastern states (e.g. Massachusetts, Vermont). Check your state agency.",
+    "sections": [
+      [
+        "Where is it protected?",
+        "New Hampshire Fish and Game notes the timber rattlesnake is protected by law there. MassWildlife and Vermont Fish & Wildlife describe limited, state-endangered populations. Never disturb dens."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "Pennsylvania Fish and Boat Commission: reptiles FAQs",
+        "url": "https://www.fishandboat.com/"
+      },
+      {
+        "name": "MassWildlife: Snakes of Massachusetts",
+        "url": "https://www.mass.gov/info-details/snakes-of-massachusetts"
+      },
+      {
+        "name": "Vermont Fish & Wildlife: Snake FAQs",
+        "url": "https://vtfishandwildlife.com/"
+      }
+    ],
+    "image": {
+      "src": "/img/ai/species-header-rock.webp",
+      "w": 1280,
+      "h": 720,
+      "alt": "Rocky woodland habitat, illustrative only",
+      "ai": true
+    }
+  },
+  {
+    "slug": "eastern-hognose-snake",
+    "common": "Eastern hognose snake",
+    "scientific": "Heterodon platirhinos",
+    "lead": "The eastern hognose snake (<i>Heterodon platirhinos</i>) is a rear-fanged snake that often flattens its neck and plays dead when threatened. UGA Savannah River Ecology Lab describes the death-feigning behaviour; it is not treated as a medically important venomous snake by eastern state agencies.",
+    "range": "Eastern United States.",
+    "size": "Typically about 0.5–1 m.",
+    "venom": "Mildly venomous to amphibian prey; not listed among medically important venomous snakes by eastern state wildlife agencies. Still do not handle wild snakes.",
+    "habitat": "Sandy soils, open woods and fields.",
+    "conservation": "Check state lists; some states track it as a species of concern.",
+    "sections": [
+      [
+        "Playing dead",
+        "When harassed, hognoses often roll onto their backs and feign death (UGA Savannah River Ecology Lab)."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "UGA Savannah River Ecology Lab: Eastern hognose snake",
+        "url": "https://srelherp.uga.edu/snakes/eastern-hognose-snake/"
+      }
+    ],
+    "image": {
+      "src": "/img/photos/eastern-hognose.webp",
+      "w": 640,
+      "h": 480,
+      "alt": "Eastern hognose snake playing dead",
+      "ai": false,
+      "credit": "Virginia State Parks staff, CC BY 2.0"
+    }
+  },
+  {
+    "slug": "california-kingsnake",
+    "common": "California kingsnake",
+    "scientific": "Lampropeltis californiae",
+    "lead": "The California kingsnake (<i>Lampropeltis californiae</i>) is a non-venomous constrictor of the western United States, often kept as a pet. It is not on California rattlesnake lists as a venomous species.",
+    "range": "Western United States, especially California and adjacent areas.",
+    "size": "Typically about 0.8–1.2 m as an adult in pet-care sources used on our pets page.",
+    "venom": "Non-venomous constrictor.",
+    "habitat": "Grassland, scrub, woodland and suburban edges.",
+    "conservation": "Check the IUCN Red List / state lists for current status.",
+    "sections": [
+      [
+        "Pet basics",
+        "Listed among beginner species on <a href=\"/pets.html\">pet snakes for beginners</a> with zoo/herpetarium size sources."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise pets page",
+        "url": "https://snakewise.org/pets.html"
+      },
+      {
+        "name": "UC IPM rattlesnake notes (for contrast with venomous species)",
+        "url": "https://ipm.ucanr.edu/"
+      }
+    ],
+    "image": {
+      "src": "/img/photos/california-kingsnake.webp",
+      "w": 800,
+      "h": 533,
+      "alt": "California kingsnake",
+      "ai": false,
+      "credit": "See /credits/"
+    }
+  },
+  {
+    "slug": "rough-green-snake",
+    "common": "Rough green snake",
+    "scientific": "Opheodrys aestivus",
+    "lead": "The rough green snake (<i>Opheodrys aestivus</i>) is a slender non-venomous snake of the eastern and south-central United States, often found in shrubs and vines.",
+    "range": "Eastern and south-central United States.",
+    "size": "Typically about 0.5–0.8 m.",
+    "venom": "Non-venomous.",
+    "habitat": "Shrubs, vines and woodland edges near water.",
+    "conservation": "Check the IUCN Red List / state lists for current status.",
+    "sections": [
+      [
+        "Identification note",
+        "Bright green slender body; not a venomous green snake of other continents. Still do not handle wild snakes."
+      ]
+    ],
+    "sources": [
+      {
+        "name": "IUCN Red List search",
+        "url": "https://www.iucnredlist.org/"
+      },
+      {
+        "name": "State wildlife agency herp lists (eastern US)",
+        "url": "https://www.fishwildlife.org/"
+      }
+    ],
+    "image": {
+      "src": "/img/photos/rough-green-snake.webp",
+      "w": 800,
+      "h": 533,
+      "alt": "Rough green snake",
+      "ai": false,
+      "credit": "See /credits/"
+    }
+  },
+  {
+    "slug": "egg-eating-snake",
+    "common": "Common egg-eating snake",
+    "scientific": "Dasypeltis scabra",
+    "lead": "Egg-eating snakes in the genus <i>Dasypeltis</i> swallow bird eggs whole and crush them with specialised vertebrae. See our egg-eating article for the mechanics papers — one of SnakeWise's strongest traffic pages.",
+    "range": "Sub-Saharan Africa (genus Dasypeltis).",
+    "size": "Slender; roughly about 0.5–1 m depending on species — see article sources.",
+    "venom": "Non-venomous egg specialists.",
+    "habitat": "Varied African habitats where birds nest.",
+    "conservation": "Check the IUCN Red List for the species of interest.",
+    "sections": [
+      [
+        "How do they eat eggs?",
+        "<a href=\"/blog/how-do-egg-eating-snakes-eat-eggs.html\">How do egg-eating snakes eat eggs?</a>"
+      ]
+    ],
+    "sources": [
+      {
+        "name": "SnakeWise: how egg-eating snakes eat eggs",
+        "url": "https://snakewise.org/blog/how-do-egg-eating-snakes-eat-eggs.html"
+      }
+    ],
+    "related_blog": "/blog/how-do-egg-eating-snakes-eat-eggs.html",
+    "image": {
+      "src": "/img/ai/post-reed-wetland.webp",
+      "w": 1152,
+      "h": 864,
+      "alt": "Reed wetland habitat, illustrative only",
+      "ai": true
+    }
+  }
+]

@@ -7,3 +7,5 @@ exclude:
   - outreach-*.md
   - screens
   - edu
+  - _data
+  - _templates

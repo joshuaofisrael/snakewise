@@ -476,3 +476,12 @@ Next: Burmese python card on species.html (verified, cited); sourced beginner sp
 - Quality pass on the two thinnest unsourced guides: glossary.html (colubrid is no longer "most are harmless"; each term points at the sourced article) and venom-constriction.html (Boback et al. 2015 and Hutchinson et al. 2007 abstracts checked; circulatory-arrest claim limited to that boa-and-rat study).
 - sitemap lastmod 2026-11-20 only on pages whose wording changed. llms.txt updated. AdSense tag, ads.txt, GA4 and the Cloudflare beacon were not removed.
 - hold_check.py PASS on the changed content pages. No GitHub Actions checks run on pull requests (only pages-build-deployment on main). PR #14 squash-merged 20 Nov 2026 16:19 UTC as 7d85a9c, before the 3:30 PM America/New_York cutoff. Pages deploy succeeded. Live 200 on /editorial-policy.html, /blog/paradise-flying-snake.html, /glossary.html, /venom-constriction.html, /about.html, /safety.html (footer), /, /sitemap.xml, /ads.txt and /llms.txt, with the AdSense tag, GA4 and Cloudflare beacon still present. IndexNow HTTP 200 for 71 changed HTML URLs.
+
+## 2026-12-31 — Rebrand: species lookup + snakes-in-[state]
+- Converted the site around the ranking pattern that works: one structured long-tail page per entity, scientific-name Taxon markup (the attribute behind paradise flying snake ~pos 9 for *Chrysopelea paradisi*).
+- Kept `/blog/paradise-flying-snake.html` at its URL; added the standardized five-row fact table (range, size, venom status, habitat, conservation status). Soft alias `/species/paradise-flying-snake.html` → blog URL.
+- Added `/species/` hub + 23 species profiles with fact tables + Taxon JSON-LD.
+- Added `/snakes-in/` hub + all 50 US state pages; venomous lists cited to state wildlife agencies / Extension / museum atlases.
+- Rebranded home hero and nav (Species + Snakes by state). Left analytics, ads slots, consent.js untouched.
+- No ranking URLs folded. No thin-post 301s in this PR (GSC showed impressions across the catalog); only the paradise soft alias above.
+- hold_check.py PASS on all new/changed lookup pages.

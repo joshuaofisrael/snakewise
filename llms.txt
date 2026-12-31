@@ -1,8 +1,14 @@
 # SnakeWise
 
-> SnakeWise is a free, original educational website about snakes for curious beginners and enthusiasts. It explains snake anatomy, movement, venom and constriction, notable species, habitats, common myths, safety around wild snakes and pet snake basics, and offers a region-by-region guide to telling venomous snakes from harmless lookalikes.
+> SnakeWise is a free snake species lookup: one sourced page per species with a consistent fact table (range, size, venom status, habitat, conservation status), plus snakes-in-[state] guides for all 50 US states drawn from wildlife agencies. The paradise flying snake profile is the model page. Guides on anatomy, safety and identification remain.
 
 The content is general education, not medical advice or a field identification key.
+
+## Species lookup and state guides
+- [Species lookup hub](https://snakewise.org/species/): one page per species with scientific-name Taxon markup and a five-row fact table
+- [Paradise flying snake](https://snakewise.org/blog/paradise-flying-snake.html): model profile (kept at ranking URL); fact table added 31 Dec 2026
+- [Snakes by US state](https://snakewise.org/snakes-in/): all 50 states, venomous species named only from official agency sources
+- Example species: [Corn snake](https://snakewise.org/species/corn-snake.html), [Copperhead](https://snakewise.org/species/copperhead.html), [Eastern diamondback](https://snakewise.org/species/eastern-diamondback-rattlesnake.html), [Sidewinder](https://snakewise.org/species/sidewinder.html)
 
 ## Guides
 - [Snake anatomy](https://snakewise.org/anatomy.html): skeleton, scales and shedding, senses, jaws and organs

@@ -79,4 +79,7 @@ footer{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:center}
 .compare-box{background:#fff;border:1px solid #e4dcf2;border-radius:18px;padding:.95rem 1.1rem;margin:1.3rem 0}
 .compare-box h2{font-size:1.15rem;margin:.1rem 0 .35rem}
 .compare-box ul{margin:.35rem 0 .2rem;padding-left:1.15rem}
+.state-index{columns:2;gap:1.5rem;margin:1rem 0 2rem;padding-left:1.2rem}
+@media (max-width:640px){.state-index{columns:1}}
+#fact-table table th{width:32%;vertical-align:top}
 @media(max-width:640px){main{padding:1rem .85rem}.grid,.next-reads ol{grid-template-columns:1fr}}
