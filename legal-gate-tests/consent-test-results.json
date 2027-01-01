@@ -1,0 +1,334 @@
+{
+  "note": "Real geo-IP cannot be simulated; EEA-like is locale/timezone only. Google Fonts requests are first-party font delivery, not counted as ad/analytics nonessential under this test filter.",
+  "branchTarget": "zero nonessential tracking/ad requests on local branch under LEGAL_HOLD_TRACKING",
+  "summary": [
+    {
+      "label": "local-US",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {},
+      "nonessentialTrackingRequestCount": 0,
+      "trackingSamples": [],
+      "phases": [
+        {
+          "phase": "1_first_load_before_interaction",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied"
+          }
+        },
+        {
+          "phase": "2_after_reject_or_ok",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        },
+        {
+          "phase": "3_after_withdraw_cookie_settings",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        },
+        {
+          "phase": "4_after_accept_attempt",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        }
+      ]
+    },
+    {
+      "label": "local-EEA-like",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "headers": {},
+      "nonessentialTrackingRequestCount": 0,
+      "trackingSamples": [],
+      "phases": [
+        {
+          "phase": "1_first_load_before_interaction",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied"
+          }
+        },
+        {
+          "phase": "2_after_reject_or_ok",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        },
+        {
+          "phase": "3_after_withdraw_cookie_settings",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        },
+        {
+          "phase": "4_after_accept_attempt",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        }
+      ]
+    },
+    {
+      "label": "local-US-GPC",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {
+        "Sec-GPC": "1"
+      },
+      "nonessentialTrackingRequestCount": 0,
+      "trackingSamples": [],
+      "phases": [
+        {
+          "phase": "1_first_load_before_interaction",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied"
+          }
+        },
+        {
+          "phase": "2_after_reject_or_ok",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        },
+        {
+          "phase": "3_after_withdraw_cookie_settings",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        },
+        {
+          "phase": "4_after_accept_attempt",
+          "trackingCount": 0,
+          "cookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "held-denied",
+            "mtm-tracking-hold-ack": "1"
+          }
+        }
+      ]
+    },
+    {
+      "label": "live-US",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {},
+      "nonessentialTrackingRequestCount": 10,
+      "trackingSamples": [
+        "https://www.googletagmanager.com/gtag/js?id=G-1CZBLC5B5V",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-1CZBLC5B5V&gtm=45je6cg1v9283854923za208zd9283854923xf1&_p=1798771082883&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&cid=2089209397.1798771083&frm=0&ngs=1&pscdl=denied&rcb=9&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~124411064~125040403~125040411&sid=1798771083&sct=1&seg=0&dl=https%3A%2F%2Fsnakewise.org%2F&dt=SnakeWise%3A%20Snake%20Facts%2C%20Species%2C%20Safety%20%26%20ID%20Guide&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=300",
+        "https://cloudflareinsights.com/cdn-cgi/rum",
+        "https://www.googletagmanager.com/gtag/js?id=G-1CZBLC5B5V",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-1CZBLC5B5V&gtm=45je6cg1v9283854923za208zd9283854923xf1&_p=1798771088356&gcs=G101&gcd=13p3v3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAAQ&cid=2089209397.1798771083&frm=0&ngs=1&pscdl=denied&rcb=2&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938469~119793974~120213116~120385423~124896444~125040403~125040411&sid=1798771083&sct=1&seg=1&dl=https%3A%2F%2Fsnakewise.org%2F&dt=SnakeWise%3A%20Snake%20Facts%2C%20Species%2C%20Safety%20%26%20ID%20Guide&en=page_view&_ee=1&tfd=241",
+        "https://cloudflareinsights.com/cdn-cgi/rum"
+      ],
+      "phases": [
+        {
+          "phase": "1_first_load_before_interaction",
+          "trackingCount": 5,
+          "cookies": [
+            "_ga_1CZBLC5B5V=.snakewise.org",
+            "_ga=.snakewise.org"
+          ],
+          "localStorage": {}
+        },
+        {
+          "phase": "2_after_reject_or_ok",
+          "trackingCount": 0,
+          "cookies": [
+            "_ga_1CZBLC5B5V=.snakewise.org",
+            "_ga=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        },
+        {
+          "phase": "3_after_withdraw_cookie_settings",
+          "trackingCount": 0,
+          "cookies": [
+            "_ga=.snakewise.org",
+            "_ga_1CZBLC5B5V=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        },
+        {
+          "phase": "4_after_accept_attempt",
+          "trackingCount": 5,
+          "cookies": [
+            "_ga=.snakewise.org",
+            "_ga_1CZBLC5B5V=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        }
+      ]
+    },
+    {
+      "label": "live-EEA-like",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "headers": {},
+      "nonessentialTrackingRequestCount": 10,
+      "trackingSamples": [
+        "https://www.googletagmanager.com/gtag/js?id=G-1CZBLC5B5V",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-1CZBLC5B5V&gtm=45je6cg1v9283854923za208zd9283854923xf1&_p=1798771090022&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&cid=1038558303.1798771090&frm=0&ngs=1&pscdl=denied&rcb=6&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=de-de&_s=1&tag_exp=115938465~115938469~120213116~120385422~125040403~125040411&sid=1798771090&sct=1&seg=0&dl=https%3A%2F%2Fsnakewise.org%2F&dt=SnakeWise%3A%20Snake%20Facts%2C%20Species%2C%20Safety%20%26%20ID%20Guide&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=267",
+        "https://cloudflareinsights.com/cdn-cgi/rum",
+        "https://www.googletagmanager.com/gtag/js?id=G-1CZBLC5B5V",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-1CZBLC5B5V&gtm=45je6cg1v9283854923za208zd9283854923xf1&_p=1798771095336&gcs=G101&gcd=13p3v3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAAQ&cid=1038558303.1798771090&frm=0&ngs=1&pscdl=denied&rcb=3&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=de-de&_s=1&tag_exp=115616985~115938466~115938469~120213116~120385423~125040403~125040411&sid=1798771090&sct=1&seg=1&dl=https%3A%2F%2Fsnakewise.org%2F&dt=SnakeWise%3A%20Snake%20Facts%2C%20Species%2C%20Safety%20%26%20ID%20Guide&en=page_view&_ee=1&tfd=122",
+        "https://cloudflareinsights.com/cdn-cgi/rum"
+      ],
+      "phases": [
+        {
+          "phase": "1_first_load_before_interaction",
+          "trackingCount": 5,
+          "cookies": [
+            "_ga_1CZBLC5B5V=.snakewise.org",
+            "_ga=.snakewise.org"
+          ],
+          "localStorage": {}
+        },
+        {
+          "phase": "2_after_reject_or_ok",
+          "trackingCount": 0,
+          "cookies": [
+            "_ga_1CZBLC5B5V=.snakewise.org",
+            "_ga=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        },
+        {
+          "phase": "3_after_withdraw_cookie_settings",
+          "trackingCount": 0,
+          "cookies": [
+            "_ga=.snakewise.org",
+            "_ga_1CZBLC5B5V=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        },
+        {
+          "phase": "4_after_accept_attempt",
+          "trackingCount": 5,
+          "cookies": [
+            "_ga=.snakewise.org",
+            "_ga_1CZBLC5B5V=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        }
+      ]
+    },
+    {
+      "label": "live-US-GPC",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "headers": {
+        "Sec-GPC": "1"
+      },
+      "nonessentialTrackingRequestCount": 10,
+      "trackingSamples": [
+        "https://www.googletagmanager.com/gtag/js?id=G-1CZBLC5B5V",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-1CZBLC5B5V&gtm=45je6ch0h2v9283854923za208zd9283854923xf1&_p=1798771097045&gcs=G101&gcd=13p3t3p3p5l1&npa=1&dma_cps=-&dma=0&cid=1656207325.1798771097&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~120213116~120385423~124896446~125040403~125040411&sid=1798771097&sct=1&seg=0&dl=https%3A%2F%2Fsnakewise.org%2F&dt=SnakeWise%3A%20Snake%20Facts%2C%20Species%2C%20Safety%20%26%20ID%20Guide&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=316",
+        "https://cloudflareinsights.com/cdn-cgi/rum",
+        "https://www.googletagmanager.com/gtag/js?id=G-1CZBLC5B5V",
+        "https://static.cloudflareinsights.com/beacon.min.js",
+        "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-1CZBLC5B5V&gtm=45je6ch0h2v9283854923za208zd9283854923xf1&_p=1798771102349&gcs=G101&gcd=13p3v3p3p5l1&npa=1&dma_cps=-&dma=0&_eu=AAAAAAQ&cid=1656207325.1798771097&frm=0&ngs=1&pscdl=denied&rcb=13&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938469~119793972~120213116~120385423~125040403~125040411&sid=1798771097&sct=1&seg=1&dl=https%3A%2F%2Fsnakewise.org%2F&dt=SnakeWise%3A%20Snake%20Facts%2C%20Species%2C%20Safety%20%26%20ID%20Guide&en=page_view&_ee=1&tfd=121",
+        "https://cloudflareinsights.com/cdn-cgi/rum"
+      ],
+      "phases": [
+        {
+          "phase": "1_first_load_before_interaction",
+          "trackingCount": 5,
+          "cookies": [
+            "_ga_1CZBLC5B5V=.snakewise.org",
+            "_ga=.snakewise.org"
+          ],
+          "localStorage": {}
+        },
+        {
+          "phase": "2_after_reject_or_ok",
+          "trackingCount": 0,
+          "cookies": [
+            "_ga_1CZBLC5B5V=.snakewise.org",
+            "_ga=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        },
+        {
+          "phase": "3_after_withdraw_cookie_settings",
+          "trackingCount": 0,
+          "cookies": [
+            "_ga=.snakewise.org",
+            "_ga_1CZBLC5B5V=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        },
+        {
+          "phase": "4_after_accept_attempt",
+          "trackingCount": 5,
+          "cookies": [
+            "_ga=.snakewise.org",
+            "_ga_1CZBLC5B5V=.snakewise.org"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted"
+          }
+        }
+      ]
+    }
+  ]
+}

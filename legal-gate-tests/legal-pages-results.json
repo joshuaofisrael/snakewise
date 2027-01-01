@@ -1,0 +1,66 @@
+[
+  {
+    "page": "/privacy.html",
+    "status": 200,
+    "title": "Privacy Policy | SnakeWise",
+    "namesLLC": true,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/terms.html",
+    "status": 200,
+    "title": "Terms of Use | SnakeWise",
+    "namesLLC": true,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/disclaimer.html",
+    "status": 200,
+    "title": "Disclaimer | SnakeWise",
+    "namesLLC": true,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/about.html",
+    "status": 200,
+    "title": "About SnakeWise | SnakeWise",
+    "namesLLC": false,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/contact.html",
+    "status": 200,
+    "title": "Contact SnakeWise | SnakeWise",
+    "namesLLC": false,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/editorial-policy.html",
+    "status": 200,
+    "title": "Editorial policy | SnakeWise",
+    "namesLLC": false,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/credits/",
+    "status": 200,
+    "title": "Photo and asset credits | SnakeWise",
+    "namesLLC": false,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  },
+  {
+    "page": "/image-policy/",
+    "status": 200,
+    "title": "Image policy | SnakeWise",
+    "namesLLC": false,
+    "contactPresent": true,
+    "brokenInternalLinks": []
+  }
+]

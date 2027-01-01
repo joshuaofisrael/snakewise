@@ -7,3 +7,7 @@ exclude:
   - outreach-*.md
   - screens
   - edu
+  - _legal_hold
+  - LEGAL_GATE_REPORT.md
+  - license-manifest.csv
+  - legal-gate-tests
